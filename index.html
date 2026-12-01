@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Sweet Deal | Loyalty Club</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #eaf8f6;
+  font-family: Georgia, serif;
+  color: #174c4b;
+  display: flex;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 36px;
+  font-style: italic;
+  color: #237e7b;
+  margin-top: 25px;
+}
+
+.subtitle {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #b69a61;
+  margin: 10px 0 35px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d5c49c;
+  border-radius: 18px;
+  padding: 30px 22px;
+  box-shadow: 0 12px 35px #174c4b18;
+}
+
+.club {
+  color: #b69a61;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+h1 {
+  font-size: 27px;
+  font-style: italic;
+  margin: 15px 0 8px;
+}
+
+.description {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #72918c;
+  line-height: 1.6;
+}
+
+.input {
+  width: 100%;
+  padding: 14px;
+  margin: 25px 0;
+  border: 1px solid #c8ded9;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.progress {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin: 15px 0 20px;
+  color: #b69a61;
+}
+
+.stamps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+}
+
+.stamp {
+  aspect-ratio: 1;
+  border: 1px solid #b9d9d3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #75aaa1;
+  font-size: 19px;
+}
+
+.footer {
+  margin-top: 28px;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #b69a61;
+}
+
+.note {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: #72918c;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="logo">The Sweet Deal</div>
+  <div class="subtitle">PRIVATE LOYALTY CLUB</div>
+
+  <div class="card">
+    <div class="club">MEMBERSHIP CARD</div>
+
+    <h1>Welcome to the Club</h1>
+
+    <p class="description">
+      Tu lealtad merece ser recompensada.
+      Disfruta de beneficios exclusivos.
+    </p>
+
+    <input
+      class="input"
+      type="text"
+      placeholder="Nombre de usuario"
+      aria-label="Nombre de usuario"
+    >
+
+    <div class="progress">YOUR REWARDS · 0 / 8</div>
+
+    <div class="stamps">
+      <div class="stamp">01</div>
+      <div class="stamp">02</div>
+      <div class="stamp">03</div>
+      <div class="stamp">04</div>
+      <div class="stamp">05</div>
+      <div class="stamp">06</div>
+      <div class="stamp">07</div>
+      <div class="stamp">08</div>
+    </div>
+
+    <div class="footer">
+      THE SWEET DEAL · EST. 2026
+    </div>
+  </div>
+
+  <p class="note">
+    Exclusivity is earned. Loyalty is rewarded.
+  </p>
+
+</div>
+</body>
+</html>
